@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Ceylon Kidz - Bill Manager new app",
+  "description": "Professional bill management and payment application for Ceylon Kidz, featuring AI-powered invoice scanning and smart financial assistance.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
